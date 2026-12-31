@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Apartamento 52: ande pela casa</title>
+<meta name="description" content="Um apartamento que saiu de uma planta e abre no navegador.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%233d4a38'/><path d='M8 25V8h16v17h-6v-8h-5v8z' fill='%23efe9dd'/></svg>">
+<link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+<canvas id="tela" tabindex="0" aria-label="Vista de dentro do apartamento. Arraste para olhar e toque no chão para andar."></canvas>
+<div id="escuro"></div>
+<main id="entrada">
+  <h1>Apartamento 52</h1>
+  <p>Um apartamento de 52 m² que saiu de uma planta. Dá para andar por todos os cômodos.</p>
+  <button id="entrar" disabled><span id="barra"></span><b id="rotulo">Carregando</b></button>
+</main>
+<nav id="mapa" hidden aria-label="Planta: toque num cômodo para ir até ele"></nav>
+<p id="dica" hidden></p>
+<p id="aviso" hidden></p>
+<script type="module" src="/main.js"></script>
+</body>
+</html>

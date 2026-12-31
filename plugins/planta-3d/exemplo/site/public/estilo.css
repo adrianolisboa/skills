@@ -1,0 +1,31 @@
+:root { --papel: #efe9dd; --tinta: #2b2a26; --verde: #3d4a38; --barro: #b9552f }
+* { box-sizing: border-box; margin: 0 }
+html, body { height: 100%; overflow: hidden; background: #1c1b18; color: var(--papel); font: 500 16px/1.45 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-tap-highlight-color: transparent }
+#tela { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; outline: none; cursor: grab }
+#tela.puxando { cursor: grabbing }
+#escuro { position: fixed; inset: 0; background: #1c1b18; opacity: 0; pointer-events: none; transition: opacity .22s }
+#escuro.on { opacity: 1 }
+#entrada { position: fixed; left: max(24px, env(safe-area-inset-left)); bottom: max(28px, env(safe-area-inset-bottom)); max-width: 380px; padding: 24px; background: var(--papel); color: var(--tinta); border-radius: 14px; transition: opacity .4s, transform .4s }
+#entrada.sai { opacity: 0; transform: translateY(12px); pointer-events: none }
+h1 { font-size: 28px; line-height: 1.1; letter-spacing: -.02em; font-weight: 700; margin-bottom: 8px }
+#entrada p { color: #57544b; margin-bottom: 18px }
+#entrar { position: relative; overflow: hidden; width: 100%; min-height: 50px; border: 0; border-radius: 9px; background: #8b9482; color: #fff; font: inherit; font-weight: 650; cursor: pointer }
+#entrar:not(:disabled) { background: var(--verde) }
+#entrar:disabled { cursor: progress }
+#entrar b { position: relative; font-weight: inherit }
+#entrada a { display: block; width: max-content; margin: 14px auto 0; padding: 6px; color: #57544b; font-size: 14px }
+#barra { position: absolute; inset: 0 auto 0 0; width: 0; background: var(--verde); transition: width .2s }
+:focus-visible { outline: 3px solid var(--barro); outline-offset: 2px }
+#mapa { position: fixed; right: max(16px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); width: min(260px, 46vw); background: rgba(239, 233, 221, .94); border-radius: 12px; padding: 10px }
+#mapa svg { display: block; width: 100%; height: auto; overflow: visible }
+#mapa .c { fill: transparent; cursor: pointer; transition: fill .15s }
+#mapa .c:hover, #mapa .c:focus-visible { fill: rgba(61, 74, 56, .16); outline: none }
+#mapa .c.aqui { fill: rgba(185, 85, 47, .22) }
+#mapa .c.falta { cursor: progress }
+#mapa .p { fill: var(--tinta) }
+#mapa text { font: 600 .33px ui-sans-serif, system-ui, sans-serif; fill: var(--tinta); text-anchor: middle; dominant-baseline: middle; pointer-events: none }
+#mapa text.falta { opacity: .4 }
+#dica, #aviso { position: fixed; left: 50%; bottom: max(24px, env(safe-area-inset-bottom)); transform: translateX(-50%); background: rgba(28, 27, 24, .82); padding: 10px 16px; border-radius: 9px; text-align: center; max-width: calc(100vw - 32px); pointer-events: none }
+#aviso { bottom: auto; top: 24px; background: var(--barro) }
+@media (max-width: 640px) { #entrada { right: 24px; max-width: none } #dica { bottom: auto; top: max(20px, env(safe-area-inset-top)); width: max-content } #mapa { width: 46vw } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important } }
