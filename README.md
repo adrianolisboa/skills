@@ -1,6 +1,8 @@
 # Skills
 
-Skills em português para o [Claude Code](https://claude.com/claude-code). Cada uma nasceu de um projeto que fiz e mostrei no [@iai.adriano](https://www.instagram.com/iai.adriano/) ou no [blog](https://www.adrianolisboa.com).
+[English](README.en.md)
+
+Skills em português e inglês para o [Claude Code](https://claude.com/claude-code). Cada uma nasceu de um projeto que fiz e mostrei no [@iai.adriano](https://www.instagram.com/iai.adriano/) ou no [blog](https://www.adrianolisboa.com).
 
 ## Instalar
 
@@ -16,7 +18,7 @@ Se der erro, seu Claude Code é antigo: atualize com `claude update` no terminal
 
 ### planta-3d: da planta à casa em que se anda
 
-[![Sala do apartamento em 3D](plugins/planta-3d/sala.jpg)](https://www.adrianolisboa.com/guia-planta-que-vira-casa/apartamento/)
+[![Sala do apartamento em 3D](planta-3d/sala.jpg)](https://www.adrianolisboa.com/guia-planta-que-vira-casa/apartamento/)
 
 [Ande por este apartamento](https://www.adrianolisboa.com/guia-planta-que-vira-casa/apartamento/). Ele saiu de uma planta de 52 m².
 
@@ -43,7 +45,7 @@ Os comandos das etapas servem para refazer uma parte só.
 
 **Você precisa de** Claude Code num plano pago, [Blender](https://www.blender.org) (grátis) e um computador com 16 GB de memória. Comece por um cômodo: a casa inteira leva horas de computador ligado.
 
-A versão para fazer à mão, pedido por pedido, está no [guia](https://www.adrianolisboa.com/guia-planta-que-vira-casa/). O código do apartamento está em [`plugins/planta-3d/exemplo`](plugins/planta-3d/exemplo).
+A versão para fazer à mão, pedido por pedido, está no [guia](https://www.adrianolisboa.com/guia-planta-que-vira-casa/). O código do apartamento está em [`planta-3d/exemplo`](planta-3d/exemplo).
 
 A ideia e a ordem das etapas vêm do [vídeo do Kevin Vaghasiya](https://x.com/KevinVaghasiya5/status/2137564228500496467).
 

@@ -11,6 +11,7 @@ Formato, em metros, com x para a direita e y para cima:
               "dobradica": ini|fim e "aberta": graus em que fica nas imagens
   pe_direito  altura do teto
   norte       graus, no sentido do relógio, do alto do desenho até o norte (0 = norte para cima)
+  idioma      "en" põe ponto no lugar da vírgula no desenho; pode faltar
   latitude    da cidade, negativa no sul; "cidade" é só para lembrar
 """
 import json, sys, math, unicodedata
@@ -71,7 +72,7 @@ def desenha(P, saida, s=110, margem=1.0):
         return ImageFont.load_default(tam * n), False
     def texto(x, y, t, tam=13, cor=preto, anc='mm'):
         f, acento = fonte(tam); d.text((x, y), t if acento else unicodedata.normalize('NFKD', t).encode('ascii', 'ignore').decode(), font=f, fill=cor, anchor=anc)
-    m2 = lambda v: f'{v:.2f}'.replace('.', ',')
+    m2 = lambda v: f'{v:.2f}'.replace('.', '.' if P.get('idioma') == 'en' else ',')
     for v in P['comodos'].values():
         for r in partes(v): caixa(r, fill='#fff', **({'outline': '#8a877d', 'width': n} if aberto(v) else {}))
     W = {w['id']: w for w in P['paredes']}

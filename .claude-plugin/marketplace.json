@@ -1,14 +1,80 @@
 {
   "name": "adrianolisboa",
-  "owner": { "name": "Adriano Lisboa", "url": "https://www.adrianolisboa.com" },
-  "description": "Skills em português para fazer coisas de verdade com o Claude Code.",
+  "owner": {
+    "name": "Adriano Lisboa",
+    "url": "https://www.adrianolisboa.com"
+  },
+  "description": "Skills do Adriano Lisboa para o Claude Code, em português e inglês. / Claude Code skills in Portuguese and English.",
   "plugins": [
     {
       "name": "planta-3d",
-      "source": "./plugins/planta-3d",
-      "description": "Transforma uma planta baixa numa casa em 3D por onde se anda no navegador, em oito etapas.",
+      "source": "./planta-3d",
+      "strict": false,
+      "version": "0.1.0",
+      "description": "Transforma uma planta baixa numa casa em 3D por onde se anda no navegador, em oito etapas, parando em cada uma para você aprovar.",
+      "author": {
+        "name": "Adriano Lisboa",
+        "url": "https://www.adrianolisboa.com"
+      },
+      "homepage": "https://www.adrianolisboa.com/guia-planta-que-vira-casa/",
+      "repository": "https://github.com/adrianolisboa/skills",
+      "license": "MIT",
       "category": "design",
-      "keywords": ["planta", "arquitetura", "blender", "threejs", "3d", "floor-plan"]
+      "keywords": [
+        "floor-plan",
+        "planta",
+        "architecture",
+        "arquitetura",
+        "blender",
+        "threejs",
+        "3d"
+      ],
+      "skills": [
+        "./pt/comecar",
+        "./pt/1-medidas",
+        "./pt/2-paredes",
+        "./pt/3-luz",
+        "./pt/4-materiais",
+        "./pt/5-moveis",
+        "./pt/6-filme",
+        "./pt/7-site",
+        "./pt/8-passeio"
+      ]
+    },
+    {
+      "name": "floor-plan-3d",
+      "source": "./planta-3d",
+      "strict": false,
+      "version": "0.1.0",
+      "description": "Turns a floor plan into a 3D home you walk through in the browser, in eight steps, stopping at each one for you to approve.",
+      "author": {
+        "name": "Adriano Lisboa",
+        "url": "https://www.adrianolisboa.com"
+      },
+      "homepage": "https://www.adrianolisboa.com/en/floor-plan-to-3d-home/",
+      "repository": "https://github.com/adrianolisboa/skills",
+      "license": "MIT",
+      "category": "design",
+      "keywords": [
+        "floor-plan",
+        "planta",
+        "architecture",
+        "arquitetura",
+        "blender",
+        "threejs",
+        "3d"
+      ],
+      "skills": [
+        "./en/start",
+        "./en/1-measure",
+        "./en/2-walls",
+        "./en/3-light",
+        "./en/4-materials",
+        "./en/5-furniture",
+        "./en/6-film",
+        "./en/7-site",
+        "./en/8-walk"
+      ]
     }
   ]
 }

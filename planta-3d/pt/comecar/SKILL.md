@@ -27,14 +27,14 @@ A pasta do plugin é `${CLAUDE_SKILL_DIR}/../..`. Resolva esse caminho agora: as
 
 | | Etapa | Arquivo | O que a pessoa aprova |
 |---|---|---|---|
-| 1 | Medidas | `RAIZ/skills/1-medidas/SKILL.md` | o desenho refeito da planta |
-| 2 | Paredes | `RAIZ/skills/2-paredes/SKILL.md` | os cômodos vazios, em cinza |
-| 3 | Luz | `RAIZ/skills/3-luz/SKILL.md` | a hora do dia e a luz, ainda em cinza |
-| 4 | Materiais | `RAIZ/skills/4-materiais/SKILL.md` | o estilo |
-| 5 | Móveis | `RAIZ/skills/5-moveis/SKILL.md` | cada cômodo pronto |
-| 6 | Filme | `RAIZ/skills/6-filme/SKILL.md` | a versão rápida, antes da final |
-| 7 | Site | `RAIZ/skills/7-site/SKILL.md` | o site ao lado das imagens |
-| 8 | Passeio | `RAIZ/skills/8-passeio/SKILL.md` | andar pela casa no próprio celular |
+| 1 | Medidas | `RAIZ/pt/1-medidas/SKILL.md` | o desenho refeito da planta |
+| 2 | Paredes | `RAIZ/pt/2-paredes/SKILL.md` | os cômodos vazios, em cinza |
+| 3 | Luz | `RAIZ/pt/3-luz/SKILL.md` | a hora do dia e a luz, ainda em cinza |
+| 4 | Materiais | `RAIZ/pt/4-materiais/SKILL.md` | o estilo |
+| 5 | Móveis | `RAIZ/pt/5-moveis/SKILL.md` | cada cômodo pronto |
+| 6 | Filme | `RAIZ/pt/6-filme/SKILL.md` | a versão rápida, antes da final |
+| 7 | Site | `RAIZ/pt/7-site/SKILL.md` | o site ao lado das imagens |
+| 8 | Passeio | `RAIZ/pt/8-passeio/SKILL.md` | andar pela casa no próprio celular |
 
 Em cada etapa:
 

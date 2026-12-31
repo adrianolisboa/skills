@@ -18,4 +18,4 @@ disable-model-invocation: true
 6. Parede branca é tinta: um pouco abaixo do branco puro, e nunca lisa como plástico.
 7. Duas peças iguais lado a lado não mostram o mesmo pedaço da textura: desloque uma delas.
 
-**Pronto quando** nenhuma textura se repete a olho nu, a escala parece certa ao lado de uma porta (2,10 m) e a pessoa aprovou o estilo em dois cômodos.
+**Pronto quando** nenhuma textura se repete a olho nu, a escala parece certa ao lado de uma porta (2,10 m) e a pessoa aprovou o estilo em dois cômodos, ou no único, se o projeto é de um cômodo só.
